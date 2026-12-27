@@ -1,7 +1,7 @@
 # Gliomlarda IDH Mutasyonu Tahmini – Bitirme Projesi
 
 **Ekip:** Elif Çağlayan, Emirhan Cengiz
-**Danışmanlar:** Prof. Dr. Esin Öztürk Işık (Boğaziçi Üniversitesi), Doç. Dr. Emir Seyyedabbasi (İstinye Üniversitesi)
+**Danışman:** Doç. Dr. Emir Seyyedabbasi (İstinye Üniversitesi)
 **Rapor başlığı:** Gliomlarda IDH Mutasyonu Tahmininde İleri MR Sekanslarının Derin Öğrenme ile Katkısının İncelenmesi: UCSF-PDGM Veri Kümesi Üzerinde Bir Çalışma
 
 Beyin tümörlü (glioma) hastaların MR görüntülerinden derin öğrenme ile **IDH mutasyonu var mı, yok mu** tahmini yapıyoruz.
